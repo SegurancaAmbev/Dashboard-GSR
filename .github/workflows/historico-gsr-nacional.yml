@@ -145,7 +145,10 @@ jobs:
                           fechamento_ja_existe = True
                       registros_antigos.append(linha)
                           
-          if fechamento_ja_existe: raise SystemExit("Fechamento do mês anterior já registrado."); novos = []
+          if fechamento_ja_existe: 
+              raise SystemExit("Fechamento do mês anterior já registrado.")
+              
+            novos = []
 
           for (regional, unidade), valores in sorted(ranking.items()):
               realizados = valores["Realizados"]
